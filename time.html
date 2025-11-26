@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Current Local Time</title>
+  <script>
+    function showLocalTime() {
+      const now = new Date();
+      document.getElementById('time').textContent = now.toString();
+    }
+    window.onload = showLocalTime;
+  </script>
+</head>
+<body>
+  <h1>Current Local Time</h1>
+  <p>The current local time is: <span id="time">Loading...</span></p>
+</body>
+</html>
